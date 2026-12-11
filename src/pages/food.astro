@@ -13,8 +13,8 @@ const foodPosts =
 ---
 
 <BaseLayout
-	title="Food hub"
-	description="Yeh Bro Food hub — Food Bro calorie calculator plus protein, cutting, and lean bulk guides."
+	title="Food — a number, then a plate"
+	description="You can eat clean and still miss the goal. Food hub: Food Bro calories, then protein, cutting, and lean bulk guides."
 	canonicalPath="/food"
 >
 	<ProductPath
@@ -27,10 +27,10 @@ const foodPosts =
 
 	<section class="wrap food-hub">
 		<p class="eyebrow anim-rise">Fuel</p>
-		<h1 class="anim-rise">Food</h1>
+		<h1 class="anim-rise">Food with a number on it</h1>
 		<p class="lede anim-rise-delay">
-			Protein first. Calories for the goal. Perfect macros can wait. Start with Food Bro — calculator
-			plus scaled day templates — then read depth when a real question shows up.
+			You can eat “clean” and the scale still doesn’t move. Open Food Bro, get calories and a day
+			template, then read a guide when a real question shows up.
 		</p>
 		<div class="cta-row anim-rise-delay-2">
 			<a class="btn btn-primary" href="/food-bro">Open Food Bro</a>
@@ -44,13 +44,13 @@ const foodPosts =
 			<a class="lead-link" href="/food-bro">
 				Food Bro
 				<span>
-					Calculator + recommended day templates (non-training, training, diet break) and a
-					Woolworths weekly shopping list.
+					Your calories, then a day: non-training, training, or diet break — plus a Woolworths list
+					you can take to the aisle.
 				</span>
 			</a>
 			<a class="lead-link" href="/food-bro/shopping">
 				Weekly shopping list
-				<span>Phone-copyable Woolworths totals for a typical training week or a diet-break week.</span>
+				<span>Woolworths weights on your phone — a normal training week, or a week when you’re flat.</span>
 			</a>
 		</section>
 
@@ -58,7 +58,7 @@ const foodPosts =
 			foodPosts.length > 0 && (
 				<section class="hub-guides">
 					<p class="eyebrow">Guides</p>
-					<h2>When you want depth</h2>
+					<h2>When the plate raises a question</h2>
 					<ul class="guide-links">
 						{foodPosts.map((post) =>
 							post ? (

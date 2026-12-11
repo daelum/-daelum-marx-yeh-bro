@@ -811,7 +811,7 @@ export function scaleCoachDayPlans(
 
 	const { age, weightKg, heightCm } = COACH_PLAN_EXAMPLE_PROFILE;
 	const { profileLine, profileNote } = coachProfileCopy(result, factors, profile);
-	const lede = `One complete daily meal plan scaled to your calorie target (baseline portions for ${age} / ${weightKg} kg / ${heightCm} cm). Food line macros come from a real food database — meal and day totals are the sum of those lines. Coconut water is prescribed inside Pre-workout. Diet-break week is optional.`;
+	const lede = `Portions scaled to your calorie target (baseline ${age} / ${weightKg} kg / ${heightCm} cm). Each food line comes from a real food database, and the day total is the sum of those lines. Coconut water stays in Pre-workout. The diet-break week is for when you are flat — not forever.`;
 
 	const reconciled = plans.map((p) => reconcileDayPlan(p));
 	return { plans: reconciled, factors, profileLine, profileNote, lede };

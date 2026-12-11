@@ -31,7 +31,7 @@ export const GUIDE_CLUSTERS: GuideCluster[] = [
 	{
 		id: 'training',
 		label: 'Training',
-		blurb: 'Simple programs, progressive overload, deloads.',
+		blurb: 'The split stalls when you hop. Overload, deloads, and a week you can repeat.',
 		pillar: 'train',
 		slugs: [
 			'beginner-full-body-program',
@@ -62,7 +62,7 @@ export const GUIDE_CLUSTERS: GuideCluster[] = [
 	{
 		id: 'food',
 		label: 'Food',
-		blurb: 'Start with Food Bro (/food-bro), then protein, cuts, lean bulks — without the app obsession.',
+		blurb: 'Open Food Bro first. Protein, cuts, and lean bulks are for when a real question shows up.',
 		pillar: 'fuel',
 		slugs: [
 			'calories-and-macros-for-lifters',
@@ -98,7 +98,7 @@ export const GUIDE_CLUSTERS: GuideCluster[] = [
 	{
 		id: 'recovery',
 		label: 'Recovery',
-		blurb: 'Sleep, walking, stress — the boring work that pays.',
+		blurb: 'You added sets. Sleep, steps, and stress are often why the bar stopped.',
 		pillar: 'recover',
 		slugs: [
 			'sleep-for-lifters',
@@ -117,7 +117,7 @@ export const GUIDE_CLUSTERS: GuideCluster[] = [
 	{
 		id: 'creatine',
 		label: 'Creatine',
-		blurb: 'Monohydrate first. Dose, myths, forms, beginners.',
+		blurb: 'Monohydrate, a daily dose, and the myths that make people quit the tub.',
 		pillar: 'fuel',
 		slugs: [
 			'best-creatine-australia',
@@ -136,7 +136,7 @@ export const GUIDE_CLUSTERS: GuideCluster[] = [
 	{
 		id: 'protein',
 		label: 'Protein powder',
-		blurb: 'Scoop maths, WPC vs WPI, plant, budget tubs.',
+		blurb: 'When food misses the target: scoop maths, WPC vs WPI, plant, and a budget tub.',
 		pillar: 'fuel',
 		slugs: [
 			'best-protein-powder-australia',
@@ -152,7 +152,7 @@ export const GUIDE_CLUSTERS: GuideCluster[] = [
 	{
 		id: 'pre',
 		label: 'Pre / caffeine',
-		blurb: 'Clear doses, stim-free options, coffee vs tub.',
+		blurb: 'A clear caffeine dose, a stim-free tub, or just the coffee you already drink.',
 		pillar: 'fuel',
 		slugs: [
 			'best-stim-free-pre-workout-australia',
@@ -167,7 +167,7 @@ export const GUIDE_CLUSTERS: GuideCluster[] = [
 	{
 		id: 'stack',
 		label: 'Stacks & shopping',
-		blurb: 'Beginner order of operations, picks, shops, mistakes.',
+		blurb: 'What to buy first, what to skip, and the mistakes that empty the wallet.',
 		pillar: 'fuel',
 		slugs: [
 			'beginner-supplement-stack-australia',
@@ -184,7 +184,7 @@ export const GUIDE_CLUSTERS: GuideCluster[] = [
 	{
 		id: 'basics',
 		label: 'Basics (optional)',
-		blurb: 'Magnesium, omega-3, vitamin D — conservative framing.',
+		blurb: 'Magnesium, omega-3, vitamin D — only after food and training are already moving.',
 		pillar: 'fuel',
 		slugs: [
 			'magnesium-for-lifters-australia',
@@ -195,7 +195,7 @@ export const GUIDE_CLUSTERS: GuideCluster[] = [
 	{
 		id: 'blueprint',
 		label: 'Bodybuilding blueprint',
-		blurb: 'Cut → health pivot → lean bulk, plus safety.',
+		blurb: 'Cut, then a health pivot, then a lean bulk — with the safety page beside it.',
 		pillar: 'culture',
 		slugs: [
 			'bodybuilding-blueprint',
@@ -208,7 +208,7 @@ export const GUIDE_CLUSTERS: GuideCluster[] = [
 	{
 		id: 'culture',
 		label: 'Culture & PED literacy',
-		blurb: 'Optional later — risks, bloodwork, coming off under care.',
+		blurb: 'Later, not day one. Risks, bloodwork, legality. Not a source.',
 		pillar: 'culture',
 		slugs: [
 			'ped-harm-reduction-australia',

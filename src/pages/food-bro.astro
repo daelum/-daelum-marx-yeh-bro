@@ -18,8 +18,8 @@ const { age, weightKg, heightCm } = COACH_PLAN_EXAMPLE_PROFILE;
 ---
 
 <BaseLayout
-	title="Food Bro — calories & macros"
-	description="Food Bro: free calorie and macro calculator plus recommended coach day templates — non-training, training, and diet break."
+	title="Food Bro — the number for this week"
+	description="Free calories for a cut, a hold, or a lean bulk, plus training-day, rest-day, and diet-break meals. Reads the profile saved in this browser."
 	canonicalPath="/food-bro"
 >
 	<ProductPath
@@ -39,9 +39,8 @@ const { age, weightKg, heightCm } = COACH_PLAN_EXAMPLE_PROFILE;
 				<FreeOffer />
 			</div>
 			<p class="lede anim-rise-delay">
-				Set daily calories and macros for a cut, maintain, or lean bulk — then run the recommended
-				coach day templates: non-training, training, or a 1–2 week diet break (~maintenance when
-				you’re flat). Reads your central Yeh Bro profile in this browser.
+				You need a number for the cut, the hold, or the lean bulk — and a plate for a training day, a
+				rest day, or a week when you’re flat. Food Bro reads the profile in this browser. No account.
 			</p>
 			<p class="fos-profile-link muted">
 				<a href="/profile?returnTo=/food-bro">Edit full profile</a> (goal weight, dietary prefs, locked
@@ -208,8 +207,8 @@ const { age, weightKg, heightCm } = COACH_PLAN_EXAMPLE_PROFILE;
 			<p class="eyebrow">Recommended</p>
 			<h2>Coach day templates</h2>
 			<p class="lede" id="plans-lede">
-				Day structures from the coach templates (baseline {age} / {weightKg} kg / {heightCm} cm).
-				Your calculator sets the kcal and portions — pick a day type below.
+				Pick the day you’re actually in. Structures come from the coach templates (baseline {age} /{' '}
+				{weightKg} kg / {heightCm} cm). Your calculator sets the kcal and the portions.
 			</p>
 			<div class="plan-meta" id="plans-meta" aria-live="polite">
 				<p class="plan-profile-line" id="plans-profile-line"></p>
@@ -256,11 +255,11 @@ const { age, weightKg, heightCm } = COACH_PLAN_EXAMPLE_PROFILE;
 
 		<section class="fos-pdf" id="personal-plan">
 			<p class="eyebrow">Download</p>
-			<h2>Personalized plan (PDF)</h2>
+			<h2>The block, in one PDF</h2>
 			<p class="lede">
-				One print-ready pack: where you are now, goal + timeframe, Yeh Bro System training (PPL /
-				PPLU), scaled nutrition day templates, a 12-week block, and a recommended next phase after
-				week 12. Save as PDF from the print dialog — no account, no backend.
+				Where you are, the goal and timeframe, Yeh Bro System training (PPL / PPLU), scaled day
+				templates, a 12-week block, and what to do after week 12. Save as PDF from the print dialog.
+				No account. No backend.
 			</p>
 			<div class="fos-actions">
 				<a class="btn btn-primary" id="fos-pdf-link" href="/food-bro/plan">Download personalized PDF</a>
@@ -271,9 +270,9 @@ const { age, weightKg, heightCm } = COACH_PLAN_EXAMPLE_PROFILE;
 
 		<section class="fos-meals" id="meals">
 			<p class="eyebrow">Also useful</p>
-			<h2>Soft plate heuristics</h2>
+			<h2>When you’re off the template</h2>
 			<p class="lede">
-				When you’re off the coach template or need protein without an app spiral.
+				A plate you can build without falling into an app spiral. Protein first.
 			</p>
 			{
 				MEAL_FRAMEWORKS.map((fw) => (
@@ -292,10 +291,10 @@ const { age, weightKg, heightCm } = COACH_PLAN_EXAMPLE_PROFILE;
 
 		<section class="fos-next">
 			<p class="eyebrow">In the system</p>
-			<h2>Food is phase 4 — not the whole plan</h2>
+			<h2>Food is phase 4. The lifting still comes with it.</h2>
 			<p class="lede">
-				Pair this with training templates and the weekly checklist. Deeper reads live on the food
-				hub when you want depth.
+				Pair the numbers with the templates and the weekly checklist. The food hub is there when a
+				question needs a longer answer.
 			</p>
 			<div class="cta-row">
 				<a class="btn btn-primary" href="/start-here">Yeh Bro System</a>

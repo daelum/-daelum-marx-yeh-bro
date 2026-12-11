@@ -25,7 +25,7 @@ export const SYSTEM_PHASES: SystemPhase[] = [
 		number: 1,
 		name: 'Foundation',
 		weeks: 'Weeks 1–2',
-		job: 'Honest baseline + a week you can actually repeat.',
+		job: 'An honest baseline, and two weeks you can repeat, before you chase a bigger goal.',
 		focus: [
 			'Pick one 12-week goal: get stronger, lose fat, or rebuild the habit — not all three.',
 			'Book 3–4 lift sessions on the calendar and protect a sleep window.',
@@ -39,7 +39,7 @@ export const SYSTEM_PHASES: SystemPhase[] = [
 		number: 2,
 		name: 'Consistency',
 		weeks: 'Weeks 3–6',
-		job: 'Same split, same big lifts, show up when life is average.',
+		job: 'Same split, same big lifts. Show up when the week is ordinary, not heroic.',
 		focus: [
 			'Run 3-day PPL or 4-day PPLU — stop program-hopping.',
 			'Leave 1–3 reps in the tank (RIR) most working sets.',
@@ -53,7 +53,7 @@ export const SYSTEM_PHASES: SystemPhase[] = [
 		number: 3,
 		name: 'Progressive overload',
 		weeks: 'Weeks 5–12+',
-		job: 'Progress the logbook — load, reps, or cleaner reps.',
+		job: 'The logbook moves: more load, more reps, or cleaner reps.',
 		focus: [
 			'Add weight or reps when you hit the top of the rep range with solid form.',
 			'Deload ~30% volume for a week if mood, sleep, or joints are wrecked for days.',
@@ -67,7 +67,7 @@ export const SYSTEM_PHASES: SystemPhase[] = [
 		number: 4,
 		name: 'Food',
 		weeks: 'Weeks 3–12 (overlap)',
-		job: 'Protein first, then calories for cut / maintain / lean bulk.',
+		job: 'Protein first. Then calories for the cut, the hold, or the lean bulk.',
 		focus: [
 			'Hit ~1.6–2.2 g protein per kg body weight most days.',
 			'Set calories from your plan targets, then run the coach day templates (training / rest / diet break).',
@@ -81,7 +81,7 @@ export const SYSTEM_PHASES: SystemPhase[] = [
 		number: 5,
 		name: 'Recovery',
 		weeks: 'Ongoing',
-		job: 'Sleep and steps as non-negotiables — not optional lifestyle fluff.',
+		job: 'Sleep and steps sit on the checklist with the sessions, or the lifts stall.',
 		focus: [
 			'Protect 7–9 hours most nights; same bedtime beats weekend catch-up.',
 			'Daily steps / walking as the default cardio base — aim for 10,000+.',
@@ -433,7 +433,7 @@ export const TRAINING_TEMPLATES: TrainingTemplate[] = [
 		level: 'Beginner → intermediate',
 		daysPerWeek: 3,
 		blurb:
-			'Three days a week — Push, Pull, Legs. Rotate through the week (e.g. Mon / Wed / Fri). One prescribed exercise per slot. Stick with it for the block.',
+			'Three days. Push, Pull, Legs. Rotate them (Mon / Wed / Fri is the usual shape). One exercise per slot. Keep this split for the block — a new one is how week three dies.',
 		days: [DAY_PUSH, DAY_PULL, DAY_LEGS],
 		progression: PPL_PROGRESSION,
 	},
@@ -443,7 +443,7 @@ export const TRAINING_TEMPLATES: TrainingTemplate[] = [
 		level: 'Beginner → intermediate',
 		daysPerWeek: 4,
 		blurb:
-			'Four days — Push, Pull, Legs, then a second Upper day for extra chest, shoulders, and arms. One exercise per slot. Add the fourth day when recovery and schedule allow.',
+			'Four days. Push, Pull, Legs, then a second Upper day for chest, shoulders, and arms. One exercise per slot. Add the fourth day only when recovery and the calendar allow.',
 		days: [DAY_PUSH, DAY_PULL, DAY_LEGS, DAY_UPPER],
 		progression: [
 			...PPL_PROGRESSION,
@@ -456,7 +456,7 @@ export const TRAINING_TEMPLATES: TrainingTemplate[] = [
 		level: 'Intermediate',
 		daysPerWeek: 5,
 		blurb:
-			'Five days — Push, Pull, Legs, Upper, then a second Legs day. More volume for people who recover well and can protect five sessions.',
+			'Five days. Push, Pull, Legs, Upper, then a second Legs day. More volume — only if you recover and you can protect all five sessions.',
 		days: [DAY_PUSH, DAY_PULL, DAY_LEGS, DAY_UPPER, DAY_LEGS_B],
 		progression: [
 			...PPL_PROGRESSION,
@@ -469,7 +469,7 @@ export const TRAINING_TEMPLATES: TrainingTemplate[] = [
 		level: 'Intermediate',
 		daysPerWeek: 6,
 		blurb:
-			'Six days — Push / Pull / Legs twice through the week. Keep loads honest; recovery and sleep matter more than hero volume.',
+			'Six days. Push, Pull, Legs, twice through. Keep the loads honest. If sleep or the sessions get sloppy, this split is the obstacle, not the goal.',
 		days: [DAY_PUSH, DAY_PULL, DAY_LEGS, DAY_PUSH, DAY_PULL, DAY_LEGS],
 		progression: [
 			...PPL_PROGRESSION,
@@ -485,7 +485,7 @@ const TRAINING_TEMPLATES_LIMITED: TrainingTemplate[] = [
 		level: 'Beginner → intermediate',
 		daysPerWeek: 3,
 		blurb:
-			'Three days — Push, Pull, Legs with dumbbells and bodyweight. One prescribed exercise per slot. No gym machines required.',
+			'Three days at home. Push, Pull, Legs with dumbbells and bodyweight. One exercise per slot. No machines, no excuse to wait for a gym.',
 		days: [DAY_PUSH_HOME, DAY_PULL_HOME, DAY_LEGS_HOME],
 		progression: PPL_PROGRESSION,
 	},
@@ -495,7 +495,7 @@ const TRAINING_TEMPLATES_LIMITED: TrainingTemplate[] = [
 		level: 'Beginner → intermediate',
 		daysPerWeek: 4,
 		blurb:
-			'Four days — Push, Pull, Legs, Upper with dumbbells and bodyweight. One exercise per slot.',
+			'Four days at home. Push, Pull, Legs, Upper — dumbbells and bodyweight. One exercise per slot. The fourth day only if the first three are already happening.',
 		days: [DAY_PUSH_HOME, DAY_PULL_HOME, DAY_LEGS_HOME, DAY_UPPER_HOME],
 		progression: [
 			...PPL_PROGRESSION,
@@ -577,7 +577,7 @@ export const WEEKLY_CHECKLIST: ChecklistGroup[] = [
 
 export const SYSTEM_PRODUCT = {
 	name: 'Yeh Bro System',
-	tagline: 'The natural playbook — best shape of your life without the circus.',
+	tagline: 'The natural path — your shape, without the circus.',
 	oneLiner:
-		'Phased training, food setup, and weekly checklists — the same structure you’d run with a good coach. Free on Yeh Bro.',
+		'Five phases, a split you can repeat, food targets, and a weekly checklist. The structure a good coach would run with you. Free on Yeh Bro.',
 };

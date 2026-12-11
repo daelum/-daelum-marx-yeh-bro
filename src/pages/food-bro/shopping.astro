@@ -17,8 +17,8 @@ const dietBreakPlain = formatDietBreakShoppingPlain();
 ---
 
 <BaseLayout
-	title="Weekly shopping list — Food Bro"
-	description="Woolworths shopping list for Food Bro coach meal plans — phone-copyable weights scaled from your Yeh Bro profile when saved."
+	title="Weekly shopping list — take it to Woolworths"
+	description="Woolworths weights for the Food Bro week — training days and rest days, or a diet-break week when you’re flat. Scaled from your profile when it’s saved."
 	canonicalPath="/food-bro/shopping"
 >
 	<ProductPath
@@ -33,11 +33,11 @@ const dietBreakPlain = formatDietBreakShoppingPlain();
 	<article class="wrap shop-page">
 		<header class="shop-hero">
 			<p class="eyebrow anim-rise">Fuel · Food Bro</p>
-			<h1 class="anim-rise">Weekly shopping list</h1>
+			<h1 class="anim-rise">The list for the aisle</h1>
 			<p class="lede anim-rise-delay" id="shop-lede">
-				Phone-copyable Woolworths totals for the coach day templates. Typical week ={' '}
-				{SHOPPING_WEEK_TRAINING_DAYS} training + {SHOPPING_WEEK_REST_DAYS} rest when your profile is
-				set. Baseline structure {age} / {weightKg} kg / {heightCm} cm.
+				Woolworths weights you can copy onto your phone. A typical week is {SHOPPING_WEEK_TRAINING_DAYS}{' '}
+				training days and {SHOPPING_WEEK_REST_DAYS} rest days once your profile is saved. Baseline
+				structure {age} / {weightKg} kg / {heightCm} cm — your numbers replace it.
 			</p>
 			<div class="shop-meta" id="shop-meta" aria-live="polite">
 				<p class="shop-scale-line" id="shop-scale-line"></p>
@@ -46,8 +46,8 @@ const dietBreakPlain = formatDietBreakShoppingPlain();
 
 		<section class="shop-gate" id="shop-gate" hidden>
 			<p class="shop-gate-lede">
-				Let’s personalise your shopping list so the amounts match your body, goal, and training days —
-				not a one-size example week.
+				This list is still the example week. Save your weight, goal, and training days so the
+				trolley matches you.
 			</p>
 			<div class="shop-gate-actions">
 				<a class="btn btn-primary" id="gate-profile-link" href="/profile?returnTo=/food-bro/shopping"
@@ -254,7 +254,7 @@ const dietBreakPlain = formatDietBreakShoppingPlain();
 		if (scaleLine) scaleLine.textContent = scaled.blurb;
 		const lede = document.getElementById('shop-lede');
 		if (lede) {
-			lede.textContent = `Phone-copyable Woolworths totals for your ${profile.weightKg} kg · ${profile.heightCm} cm profile. Typical week = ${days} training + ${restDays(days)} rest. Coconut water stays 1 L per Intra day.`;
+			lede.textContent = `Woolworths totals for your ${profile.weightKg} kg · ${profile.heightCm} cm week. ${days} training days, ${restDays(days)} rest days. Coconut water stays 1 L on each Intra day.`;
 		}
 		const heading = document.getElementById('typical-heading');
 		if (heading) heading.textContent = `${days} training · ${restDays(days)} rest`;
