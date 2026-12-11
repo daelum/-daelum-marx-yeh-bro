@@ -6,24 +6,24 @@ import { SYSTEM_HREF, SYSTEM_NAME } from '../data/products';
 
 const title = 'Yeh Bro Shop — Coming Soon';
 const description =
-	'Yeh Bro Shop is coming soon — apparel, legal sports nutrition, energy drinks, and gym accessories. Same metal grit as the system.';
+	'You want the tee, the can, the straps. Yeh Bro Shop is not open yet — apparel, legal sports nutrition, energy drinks, gym accessories. No products or prices until it is.';
 
 const categories = [
 	{
 		name: 'Apparel',
-		line: 'Metal tees and gym kits built for the floor — not a fashion drop.',
+		line: 'Tees and kits for the floor. Not a fashion drop. Not for sale yet.',
 	},
 	{
 		name: 'Supplements',
-		line: 'Legal sports nutrition you’d actually run — creatine, protein, basics.',
+		line: 'Legal sports nutrition you’d actually run — creatine, protein, basics. Not listed yet.',
 	},
 	{
 		name: 'Energy drinks',
-		line: 'Cold cans for the session. Same jagged mark. No soft-drink cosplay.',
+		line: 'A cold can for the session. Same jagged mark. Not on the shelf yet.',
 	},
 	{
 		name: 'Gym accessories',
-		line: 'Straps, bags, and kit that survives a dark warehouse gym.',
+		line: 'Straps, bags, kit that survives a dark warehouse gym. Still being built.',
 	},
 ];
 
@@ -72,8 +72,8 @@ const shopLd = {
 			</p>
 			<h1 id="shop-headline" class="shop-headline anim-rise-delay">Coming soon</h1>
 			<p class="shop-line anim-rise-delay">
-				Apparel. Legal sports nutrition. Energy drinks. Gym accessories. Built for the floor —
-				not a soft launch.
+				You want kit for the floor. The store is not open. Apparel, legal sports nutrition, energy
+				drinks, accessories — when they exist, not before.
 			</p>
 			<div class="cta-row anim-rise-delay-2">
 				<a class="btn btn-primary" href={SYSTEM_HREF}>{SYSTEM_NAME}</a>
@@ -89,10 +89,10 @@ const shopLd = {
 
 	<section class="section wrap shop-coming">
 		<p class="eyebrow">What’s coming</p>
-		<h2>Four lanes. One shop.</h2>
+		<h2>Four lanes. Nothing you can buy today.</h2>
 		<p class="lede shop-coming-lede">
-			No fake product grid yet — just the categories we’re building toward. Training and food stay
-			free in the system while the store comes online.
+			No product grid, because there is nothing to sell yet. These are the categories we’re building.
+			Training and food stay free in the system until the store is real.
 		</p>
 		<ul class="shop-lanes">
 			{
@@ -122,9 +122,10 @@ const shopLd = {
 
 	<section class="section-tight wrap shop-close">
 		<p class="eyebrow">Meanwhile</p>
-		<h2>Run the system. Watch the drop.</h2>
+		<h2>Train and eat now. The drop can wait.</h2>
 		<p class="lede">
-			Run the free system and Food Bro now. When the shop opens, you’ll hear it on Instagram first.
+			The free system and Food Bro are the thing you can use today. When the shop opens, Instagram
+			hears it first.
 		</p>
 		<div class="cta-row">
 			<a class="btn btn-primary" href={SYSTEM_HREF}>Open {SYSTEM_NAME}</a>
@@ -136,7 +137,7 @@ const shopLd = {
 <style>
 	.shop-hero {
 		position: relative;
-		min-height: min(100svh, 920px);
+		min-height: min(calc(100svh - 4.25rem), 920px);
 		display: flex;
 		align-items: flex-end;
 		padding: 6rem 0 3.75rem;
@@ -321,7 +322,7 @@ const shopLd = {
 	@media (max-width: 720px) {
 		.shop-hero {
 			align-items: flex-end;
-			min-height: min(100svh, 860px);
+			min-height: min(calc(100svh - 4.25rem), 860px);
 			padding-top: 5rem;
 		}
 		.shop-hero-img {

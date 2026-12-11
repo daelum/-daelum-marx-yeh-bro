@@ -3,15 +3,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout
-	title="Your Yeh Bro plan — download PDF"
-	description="Your personalised Yeh Bro training + nutrition plan — download the coaching PDF."
+	title="Your Yeh Bro plan"
+	description="The training and nutrition PDF built from your stats. Open it after checkout — $4.99, once."
 	funnel
 	canonicalPath="/plan"
 >
 	<article class="wrap plan-page" id="plan-page">
 		<header class="plan-screen-only">
 			<p class="eyebrow">Personalised plan</p>
-			<h1>Your plan</h1>
+			<h1>The PDF from your stats</h1>
 			<p class="lede" id="gate-msg">Checking access…</p>
 			<div class="cta-row" id="plan-actions" hidden>
 				<button type="button" class="btn btn-secondary" id="btn-print">Download coaching PDF</button>
@@ -25,8 +25,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 		<section class="plan-success plan-screen-only" id="plan-success" hidden>
 			<p class="eyebrow">You’re in</p>
-			<h2 id="success-title">Plan unlocked</h2>
-			<p class="lede" id="success-lede">Your personalised plan is ready.</p>
+			<h2 id="success-title">You paid. The plan is yours.</h2>
+			<p class="lede" id="success-lede">Download it. Then run the week.</p>
 			<ul class="success-meta" id="success-meta"></ul>
 			<div class="cta-row">
 				<button type="button" class="btn btn-primary" id="btn-success-print">Download PDF</button>
@@ -37,14 +37,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 		<div id="plan-locked" class="plan-missing" hidden>
 			<p class="lede" id="locked-msg">
-				Complete checkout to unlock your personalised PDF. Stats stay saved in this browser.
+				Checkout is the gate. Your stats are already in this browser — pay once and the PDF opens.
 			</p>
 			<a class="btn btn-primary" href="/#intake" id="locked-cta">BUILD MY PLAN — $4.99</a>
 		</div>
 
 		<div id="plan-missing" class="plan-missing" hidden>
 			<p class="lede">
-				Enter your name, email, and stats first — then come back for your PDF.
+				Name, email, and stats first. Then this page has a PDF to give you.
 			</p>
 			<a class="btn btn-secondary" href="/#intake">Enter your stats</a>
 		</div>
@@ -677,12 +677,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 		const lede = document.getElementById('success-lede');
 		const meta = document.getElementById('success-meta');
 		if (title) {
-			title.textContent = doc.firstName ? `${doc.firstName}, you’re unlocked` : 'Plan unlocked';
+			title.textContent = doc.firstName ? `${doc.firstName}, the week is written` : 'You paid. The plan is yours.';
 		}
 		if (lede) {
 			lede.textContent = doc.firstName
-				? `${doc.firstName}, your personalised Yeh Bro plan is ready to download.`
-				: 'Your personalised Yeh Bro plan is ready to download.';
+				? `${doc.firstName}, download the PDF and run the week it describes.`
+				: 'Download the PDF and run the week it describes.';
 		}
 		if (meta) {
 			meta.innerHTML = `
@@ -694,8 +694,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 		}
 		if (successNext) {
 			successNext.textContent = doc.firstName
-				? `${doc.firstName}, run the plan for a few weeks. If you want weekly accountability later, coaching is an optional add-on — this PDF is the product you paid for.`
-				: 'Run the plan for a few weeks. If you want weekly accountability later, coaching is an optional add-on — this PDF is the product you paid for.';
+				? `${doc.firstName}, run it for a few weeks. Coaching is optional later if you want someone on the log. This PDF is what you paid for.`
+				: 'Run it for a few weeks. Coaching is optional later if you want someone on the log. This PDF is what you paid for.';
 		}
 		successEl.hidden = false;
 		void maybeEmailPlan(doc);
@@ -814,7 +814,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 			});
 			if (unlockBanner) {
 				unlockBanner.hidden = false;
-				unlockBanner.textContent = 'Payment verified — your personalised plan is unlocked.';
+				unlockBanner.textContent = 'Payment verified. The plan built from your stats is open.';
 			}
 			await renderPlan({ showSuccess: true });
 			return;
@@ -856,7 +856,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 			missing && (missing.hidden = false);
 			return;
 		}
-		showLocked('Complete checkout to unlock your personalised PDF. Your stats are already saved.');
+		showLocked('Checkout is the gate. Your stats are already saved in this browser.');
 	}
 
 	void gateAndRender();

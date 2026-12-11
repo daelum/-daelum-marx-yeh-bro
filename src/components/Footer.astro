@@ -1,5 +1,6 @@
 ---
 import BrandLogo from './BrandLogo.astro';
+import { SITE_TAGLINE } from '../consts';
 import { NAV_PILLARS } from '../data/pillars';
 
 interface Props {
@@ -15,7 +16,7 @@ const year = new Date().getFullYear();
 		<a class="footer-brand" href="/" aria-label="Yeh Bro home">
 			<BrandLogo size="md" decorative />
 		</a>
-		<p class="footer-tagline">TRAIN HARD. EAT BIG. LIVE UNAPOLOGETICALLY.</p>
+		<p class="footer-tagline">{SITE_TAGLINE}</p>
 		<p class="footer-disclosure">
 			Gym education · not medical advice.{' '}
 			<a href="/disclosure">Disclosure</a>

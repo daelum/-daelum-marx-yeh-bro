@@ -14,8 +14,8 @@ const goals = Object.entries(GOAL_DEFAULTS) as [Goal, (typeof GOAL_DEFAULTS)[Goa
 ---
 
 <BaseLayout
-	title="Your profile — Yeh Bro"
-	description="Central Yeh Bro profile — body, training days, calorie and macro targets, and Food Bro settings. Saved in this browser. No signup."
+	title="Your profile — the numbers everything reads"
+	description="Weight, training days, calories, and Food Bro settings. Saved in this browser. Change them once. No signup."
 	canonicalPath="/profile"
 >
 	<ProductPath
@@ -28,15 +28,14 @@ const goals = Object.entries(GOAL_DEFAULTS) as [Goal, (typeof GOAL_DEFAULTS)[Goa
 
 	<article class="wrap profile-page">
 		<header class="prof-hero">
-			<p class="eyebrow anim-rise">Your setup</p>
-			<h1 class="anim-rise">Profile</h1>
+			<p class="eyebrow anim-rise">Saved in this browser</p>
+			<h1 class="anim-rise">Change it once.</h1>
 			<div class="anim-rise">
 				<FreeOffer />
 			</div>
 			<p class="lede anim-rise-delay">
-				One place for body stats, training days, calorie targets, and Food Bro settings. Change here —
-				Food Bro, shopping, meal templates, and your personalized PDF all follow. Stays in this
-				browser.
+				Weight, days, calories, Food Bro. Change them here and the calculator, the shopping list, the
+				meals, and the PDF follow. No account to lose.
 			</p>
 			<p class="return-note muted" id="return-note" hidden></p>
 		</header>

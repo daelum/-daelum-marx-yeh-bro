@@ -21,7 +21,7 @@ export const PDF_PLAN_HREF = '/plan';
 export const COACHING_UPSELL = {
 	name: 'Personalised accountability coaching',
 	blurb:
-		'Goes far deeper than the PDF — personalised accountability, check-ins, and plan adjustments while you run the block.',
+		'The PDF is yours to run. If the week still slips when nobody looks at the log, coaching adds check-ins and adjustments for the block. Optional.',
 	weeklyAud: 150,
 	paidInFullWeeklyAud: 110,
 	weeks: 12,

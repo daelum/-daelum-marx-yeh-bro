@@ -51,75 +51,75 @@ const homeLd = [
 
 const failReasons = [
 	{
-		title: 'Too much guessing',
-		body: 'Changing programs every few weeks makes progress hard to track. You need a repeatable routine and a way to progress.',
+		title: 'You swap the program',
+		body: 'A new split every few weeks resets the logbook. You need the same days, the same lifts, and a rule for when the load goes up.',
 	},
 	{
-		title: 'No nutrition plan',
-		body: '“Healthy” can mean anything. A useful plan gives calorie and protein targets — and meals that make those targets practical.',
+		title: '“Healthy” has no number',
+		body: 'Cleaner food, stuck scale. A useful plan names calories and protein — and meals that hit them on a training day and a rest day.',
 	},
 	{
-		title: 'Life gets in the way',
-		body: 'Miss a session or have a rough weekend and the whole plan gets binned. Better habits survive ordinary weeks.',
+		title: 'One bad weekend bins it',
+		body: 'Miss a session and the whole plan feels failed. A plan that works expects an ordinary, messy week.',
 	},
 	{
-		title: 'Info overload',
-		body: 'Reels, conflicting advice, calculators you never finish. You know more than you execute — because nothing was built for you.',
+		title: 'The feed outruns the gym',
+		body: 'Reels, half-finished calculators, advice that disagrees. You are not short on information. Nothing was built from your stats.',
 	},
 ];
 
 const pdfIncludes = [
 	{
 		title: 'Training plan',
-		body: '3–6 day splits (PPL, PPLU, 5-day, or PPL×2) — exercises, sets, reps, and progression guidance matched to the days you can train.',
+		body: '3–6 day splits (PPL, PPLU, 5-day, or PPL×2). Exercises, sets, reps, and when to add load — matched to the days you can train, so Monday is not a debate.',
 	},
 	{
 		title: 'Calories & macros',
-		body: 'Estimated targets from your height, weight, age, sex, activity, and goal. Starting point — adjust from real-world progress.',
+		body: 'Targets from your height, weight, age, sex, activity, and goal. A starting point you adjust when the scale and the sessions say so.',
 	},
 	{
 		title: 'Meal templates',
-		body: 'Training-day, rest-day, and diet-break meals with food lines, quantities, kcal, and macros that add up.',
+		body: 'Training-day, rest-day, and diet-break meals with food, quantities, kcal, and macros that add up. “Eat better” becomes a plate.',
 	},
 	{
 		title: 'Shopping list',
-		body: 'Ingredients combined into a weekly list — AU supermarket-friendly weights you can use on your phone.',
+		body: 'Those meals, combined. Australian supermarket weights you can read on your phone in the aisle.',
 	},
 	{
-		title: 'Clear starting point',
-		body: '12-week framing, practical guidance, and a next-phase note so you’re not guessing after week four.',
+		title: 'A twelve-week block',
+		body: 'Framing, practical guidance, and a next-phase note so week four is not where you start guessing again.',
 	},
 ];
 
 const whoFor = [
-	'Fat loss or structured weight loss without turning food into punishment',
-	'Building muscle and strength with a routine you can actually repeat',
-	'Getting back into training after a restart cycle',
-	'First-timers who want a practical plan, not jargon',
-	'People who train already but need nutrition that matches their week',
-	'Anyone tired of program-hopping and wanting one clear starting point',
+	'You want fat off without every meal feeling like a penalty',
+	'You want muscle and strength from a split you can repeat',
+	'You have restarted before. This time the plan has to survive week three',
+	'You are new. You want sets and meals, not gym slang',
+	'You already train. The food still does not match the week',
+	'You are done collecting programs. You want one place to start',
 ];
 
 const faqItems = [
 	{
 		q: 'Is the PDF actually personalised?',
-		a: 'Yes. It’s built from the details you enter — body stats, goal, activity, and training days — not a generic template with your name stuck on top.',
+		a: 'Yes. It is built from what you type — body stats, goal, activity, training days. Not a generic file with your name pasted on.',
 	},
 	{
 		q: 'Is coaching required?',
-		a: 'No. The $4.99 PDF is a standalone product. Coaching is optional and only offered at checkout if you want deeper accountability.',
+		a: 'No. The $4.99 PDF stands on its own. Coaching appears at checkout only if you want someone checking the block with you.',
 	},
 	{
 		q: 'Can I use it if I’m a beginner?',
-		a: 'Yes. The plan is meant to help you establish a straightforward training routine, improve nutrition habits, and build consistency. You don’t need to already “speak gym”.',
+		a: 'Yes. The point is a straightforward routine, clearer food, and weeks you finish. You do not need to already speak gym.',
 	},
 	{
 		q: 'Does the calorie target guarantee weight loss?',
-		a: 'No calculator can guarantee an outcome. Calorie estimates are starting points. Real-world progress, recovery, hunger, and adherence should guide sensible adjustments.',
+		a: 'No. No calculator can. The number is a start. Progress, recovery, hunger, and whether you can stick to it decide the next adjustment.',
 	},
 	{
 		q: 'What do I get after I pay?',
-		a: 'Your personalised training + nutrition plan page — training, calories, macros, meals, and shopping list — ready to save as PDF or print.',
+		a: 'Your plan page: training, calories, macros, meals, and a shopping list. Save it as a PDF or print it.',
 	},
 ];
 ---
@@ -157,27 +157,27 @@ const faqItems = [
 			</p>
 			<p class="hero-eyebrow anim-rise">{SITE_EYEBROW}</p>
 			<h1 id="hero-headline" class="hero-tagline anim-rise-delay">
-				Stop guessing.<br /><em>Start building.</em>
+				Your stats.<br /><em>Your week.</em>
 			</h1>
 			<p class="hero-sub anim-rise-delay">
-				A personalised training and nutrition plan built around your body, your goal, and the days
-				you can actually get to the gym. No crash course. No random program. Just a plan you can
-				follow — {PDF_OFFER_PRICE_LABEL} AUD.
+				Another split dies because it assumes six training days. Enter your numbers and the days
+				you can get there. You leave with the program, the calories, the meals, and the shopping
+				list — {PDF_OFFER_PRICE_LABEL} AUD, once.
 			</p>
 			<div class="cta-row anim-rise-delay-2">
 				<a class="btn btn-primary" href="#intake">{PDF_CTA_LABEL}</a>
-				<span class="hero-micro">One payment · Personalised PDF · No subscription</span>
+				<span class="hero-micro">One payment · PDF from your stats · No subscription</span>
 			</div>
 		</div>
 	</section>
 
 	<section class="section wrap" id="fail" aria-labelledby="fail-heading">
-		<p class="eyebrow">The real problem</p>
-		<h2 id="fail-heading">You don’t need more information. You need a plan you can stick to.</h2>
+		<p class="eyebrow">The stall</p>
+		<h2 id="fail-heading">You already know the advice. The week still falls apart.</h2>
 		<p class="lede">
-			Most people already know they should train, eat better, and be consistent. The wheels come off
-			when the plan is confusing, unrealistic — or built for someone else. You’re not necessarily
-			lacking discipline. You may just lack a clear practical system.
+			Train. Eat. Be consistent. You have heard it. The plan fails when it is confusing, built for a
+			stranger, or so strict that one missed session bins it. The missing piece is often a week you
+			can repeat.
 		</p>
 		<ul class="fail-grid">
 			{
@@ -193,15 +193,14 @@ const faqItems = [
 
 	<section class="section shift" id="shift" aria-labelledby="shift-heading">
 		<div class="wrap shift-inner">
-			<p class="eyebrow">A better start</p>
-			<h2 id="shift-heading">Make the plan fit your life. Then get to work.</h2>
+			<p class="eyebrow">The turn</p>
+			<h2 id="shift-heading">Yeh Bro writes the week. You run it.</h2>
 			<p class="lede">
-				Your plan starts with your details — not a stranger’s routine from social media. Goal, body
-				stats, activity, and training availability become a sensible starting point for training,
-				calories, protein, meals, and shopping.
+				Your goal, height, weight, age, activity, and training days become the split, the calorie
+				target, the meals, and the supermarket list. Not a stranger’s routine from a reel.
 			</p>
 			<p class="manifesto">
-				The goal isn’t a perfect week. It’s a plan you can come back to when the week isn’t perfect.
+				The win is not a perfect week. It is opening the same plan after a bad one.
 			</p>
 			<div class="cta-row">
 				<a class="btn btn-primary" href="#intake">{PDF_CTA_LABEL}</a>
@@ -210,11 +209,11 @@ const faqItems = [
 	</section>
 
 	<section class="section wrap" id="who" aria-labelledby="who-heading">
-		<p class="eyebrow">Who it’s for</p>
-		<h2 id="who-heading">Beginners welcome. Experienced lifters still covered.</h2>
+		<p class="eyebrow">Who walks in</p>
+		<h2 id="who-heading">First year in the gym, or ten. Same stuck week.</h2>
 		<p class="lede">
-			Not only for people who already live in the gym. If you want fat loss, muscle, strength,
-			fitness, or better habits — this is a practical starting point.
+			Fat loss, muscle, strength, or a restart. If you want the next twelve weeks written down, this
+			is the starting point.
 		</p>
 		<ul class="who-list">
 			{whoFor.map((line) => <li>{line}</li>)}
@@ -222,11 +221,11 @@ const faqItems = [
 	</section>
 
 	<section class="section wrap" id="whats-inside" aria-labelledby="inside-heading">
-		<p class="eyebrow">What you get</p>
-		<h2 id="inside-heading">Everything you need to start. Nothing you don’t.</h2>
+		<p class="eyebrow">In the PDF</p>
+		<h2 id="inside-heading">Twelve weeks. Your numbers. Nothing extra.</h2>
 		<p class="lede">
-			A practical plan designed to take the guesswork out of your next 12 weeks. Only real,
-			functioning deliverables.
+			Guesswork out of the next block. Only pieces that exist: the split, the targets, the meals, the
+			list.
 		</p>
 		<ul class="include-list">
 			{
@@ -242,20 +241,20 @@ const faqItems = [
 
 	<section class="section how" id="how" aria-labelledby="how-heading">
 		<div class="wrap">
-			<p class="eyebrow">How it works</p>
-			<h2 id="how-heading">Three steps. Simple enough to actually do.</h2>
+			<p class="eyebrow">How you start</p>
+			<h2 id="how-heading">Three moves. Then you are in the gym.</h2>
 			<ol class="how-steps">
 				<li>
-					<strong>Tell us about you</strong>
-					<span>Stats, goal, activity, and how many days you can train.</span>
+					<strong>Put the week on the table</strong>
+					<span>Stats, goal, activity, and how many days you can actually train.</span>
 				</li>
 				<li>
-					<strong>Your plan is built</strong>
+					<strong>The plan gets written</strong>
 					<span>Training, calories, macros, meal templates, and a shopping list.</span>
 				</li>
 				<li>
-					<strong>Purchase → PDF</strong>
-					<span>Pay {PDF_OFFER_PRICE_LABEL} once. Open your plan. Save as PDF / print.</span>
+					<strong>Pay once. Open it.</strong>
+					<span>Pay {PDF_OFFER_PRICE_LABEL}. Save the PDF or print it. Start.</span>
 				</li>
 			</ol>
 		</div>
@@ -263,10 +262,10 @@ const faqItems = [
 
 	<section class="section wrap" id="intake" aria-labelledby="intake-heading">
 		<p class="eyebrow">Your stats</p>
-		<h2 id="intake-heading">Build it around you.</h2>
+		<h2 id="intake-heading">Your numbers. Not a stranger’s.</h2>
 		<p class="lede">
-			Saved in this browser — no account. Fill this in, then grab the plan. Example shape: 36 /
-			80&nbsp;kg / 178&nbsp;cm — use your own numbers.
+			Saved in this browser. No account. The placeholders are an example — 36 / 80&nbsp;kg /
+			178&nbsp;cm. Type yours, then take the plan.
 		</p>
 
 		<form id="funnel-form" class="funnel-form" novalidate>
@@ -505,12 +504,12 @@ const faqItems = [
 
 	<section class="section offer" id="offer" aria-labelledby="offer-heading">
 		<div class="wrap offer-inner">
-			<p class="eyebrow">One-time purchase</p>
-			<h2 id="offer-heading">A plan you can start today.</h2>
+			<p class="eyebrow">One payment</p>
+			<h2 id="offer-heading">Custom write-ups cost hundreds. This is {PDF_OFFER_PRICE_LABEL}.</h2>
 			<p class="lede">
-				People often pay hundreds for a custom training + nutrition write-up. You’re getting
-				coach-grade personalisation for {PDF_OFFER_PRICE_LABEL} AUD — honest price, no fake “was
-				$X” strikethrough, no countdown timers.
+				People pay a lot more for a training and nutrition write-up built from their stats. Yours
+				is {PDF_OFFER_PRICE_LABEL} AUD. The price on the page is the price — no fake “was $X”, no
+				countdown.
 			</p>
 			<p class="price-line">
 				<span class="price">{PDF_OFFER_PRICE_LABEL}</span>
@@ -526,8 +525,8 @@ const faqItems = [
 		<p class="eyebrow">Checkout</p>
 		<h2 id="checkout-heading">Confirm &amp; pay</h2>
 		<p class="lede" id="checkout-summary">
-			Personalised PDF — {PDF_OFFER_PRICE_LABEL} AUD. Optional coaching add-on below if you want
-			deeper accountability.
+			Personalised PDF — {PDF_OFFER_PRICE_LABEL} AUD. Coaching sits below if you want check-ins. You
+			do not need it to start.
 		</p>
 
 		<div class="checkout-card" id="checkout-pdf-line">
@@ -581,28 +580,28 @@ const faqItems = [
 
 	<section class="section wrap" id="coaching-note" aria-labelledby="coaching-note-heading">
 		<p class="eyebrow">Optional support</p>
-		<h2 id="coaching-note-heading">Some people need a plan. Others need someone in their corner.</h2>
+		<h2 id="coaching-note-heading">Some weeks need a plan. Some need a check-in.</h2>
 		<p class="lede">
-			The PDF is yours to run independently. If you want deeper accountability, check-ins, and
-			adjustments, coaching is offered as an optional add-on at checkout — not a requirement.
-			Weekly {COACHING_WEEKLY_LABEL}, or {COACHING_PAID_IN_FULL_TOTAL_LABEL} paid upfront (
-			{COACHING_PAID_IN_FULL_WEEKLY_LABEL} × {COACHING_UPSELL.weeks}).
+			The PDF runs without us. If you stall when nobody looks at the log, coaching is an optional
+			add-on at checkout — check-ins and adjustments, not a requirement. Weekly {COACHING_WEEKLY_LABEL},
+			or {COACHING_PAID_IN_FULL_TOTAL_LABEL} paid upfront ({COACHING_PAID_IN_FULL_WEEKLY_LABEL} ×{' '}
+			{COACHING_UPSELL.weeks}).
 		</p>
 	</section>
 
 	<section class="section-tight wrap" id="reassure" aria-labelledby="reassure-heading">
 		<p class="eyebrow">Straight talk</p>
-		<h2 id="reassure-heading">Education, not medical advice.</h2>
+		<h2 id="reassure-heading">A starting point. Not a clinician.</h2>
 		<p class="lede">
-			Calorie and training estimates are a starting point. Adjust from how you feel, how training
-			goes, and your scale trend. Under 18 or clinical conditions — talk to a clinician. The PDF
-			stands alone; coaching is optional at checkout only.
+			Calorie and training estimates are where you begin. Adjust from how you feel, how the sessions
+			go, and the scale trend. Under 18, or a clinical condition — talk to a clinician. The PDF
+			stands alone. Coaching is optional, and only at checkout.
 		</p>
 	</section>
 
 	<section class="section wrap faq" id="faq" aria-labelledby="faq-heading">
-		<p class="eyebrow">Straight answers</p>
-		<h2 id="faq-heading">Before you start.</h2>
+		<p class="eyebrow">Before you pay</p>
+		<h2 id="faq-heading">The questions that stall the click.</h2>
 		<div class="faq-list">
 			{
 				faqItems.map((item) => (
@@ -616,10 +615,10 @@ const faqItems = [
 	</section>
 
 	<section class="section-tight wrap final-cta" id="final" aria-labelledby="final-heading">
-		<p class="eyebrow">Ready?</p>
-		<h2 id="final-heading">Don’t wait for another Monday.</h2>
+		<p class="eyebrow">This week</p>
+		<h2 id="final-heading">Don’t hand Monday to another restart.</h2>
 		<p class="lede">
-			Enter your stats, pay {PDF_OFFER_PRICE_LABEL}, open the PDF. Same Yeh Bro metal. Built for you.
+			Stats in. {PDF_OFFER_PRICE_LABEL}. PDF open. Same Yeh Bro standard — written from your numbers.
 		</p>
 		<div class="cta-row">
 			<a class="btn btn-primary" href="#intake">{PDF_CTA_LABEL}</a>
@@ -627,7 +626,7 @@ const faqItems = [
 	</section>
 
 	<div class="sticky-cta" id="sticky-cta" hidden>
-		<span class="sticky-copy">Personalised plan · <strong>{PDF_OFFER_PRICE_LABEL} AUD</strong></span>
+		<span class="sticky-copy">Your week · <strong>{PDF_OFFER_PRICE_LABEL} AUD</strong></span>
 		<a class="btn btn-primary" href="#intake">{PDF_CTA_LABEL}</a>
 	</div>
 </BaseLayout>
@@ -931,7 +930,7 @@ const faqItems = [
 			return;
 		}
 		if (funnelNote) {
-			funnelNote.textContent = `Stats saved. ${PDF_OFFER_PRICE_LABEL} unlocks your personalised PDF.`;
+			funnelNote.textContent = `Stats saved in this browser. ${PDF_OFFER_PRICE_LABEL} opens your PDF.`;
 		}
 		showCheckout();
 	});
@@ -975,10 +974,10 @@ const faqItems = [
 <style>
 	.hero {
 		position: relative;
-		min-height: min(100svh, 920px);
+		min-height: min(calc(100svh - 4.25rem), 920px);
 		display: flex;
 		align-items: flex-end;
-		padding: 6rem 0 3.5rem;
+		padding: 6rem 0 2.5rem;
 		overflow: hidden;
 		border-bottom: 1px solid var(--yb-edge);
 	}
@@ -1126,6 +1125,9 @@ const faqItems = [
 		box-shadow: 0 10px 40px rgba(0, 0, 0, 0.55);
 		width: min(calc(100% - 1.5rem), 34rem);
 		justify-content: space-between;
+	}
+	.sticky-cta[hidden] {
+		display: none;
 	}
 	.sticky-cta .sticky-copy {
 		font-size: 0.78rem;
@@ -1465,7 +1467,7 @@ const faqItems = [
 	}
 	@media (max-width: 720px) {
 		.hero {
-			min-height: min(100svh, 860px);
+			min-height: min(calc(100svh - 4.25rem), 860px);
 			padding-top: 5rem;
 		}
 		.hero-img {
